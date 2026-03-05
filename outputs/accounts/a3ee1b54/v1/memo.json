@@ -1,0 +1,17 @@
+{
+  "account_id": "a3ee1b54",
+  "company_name": "Guardian Fire Protection",
+  "business_hours": {},
+  "office_address": null,
+  "services_supported": [
+    "sprinkler repair",
+    "fire alarm service"
+  ],
+  "emergency_definition": [
+    "sprinkler leak"
+  ],
+  "questions_or_unknowns": [
+    "business hours missing"
+  ],
+  "notes": "Extracted from demo call"
+}
